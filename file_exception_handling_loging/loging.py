@@ -5,4 +5,3 @@ logging.info("Bookings information")
 logging.warning("High traffic")
 logging.error("Something went wrong")
 logging.critical("Server has crashed")
-

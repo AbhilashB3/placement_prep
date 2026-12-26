@@ -5,4 +5,3 @@ for i in range(len(a)):
     total+=a[i]
 miss=sum-total
 print(miss)
-
