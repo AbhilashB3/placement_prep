@@ -1,0 +1,9 @@
+f=open("chat.txt","w+")
+f.write('''
+hii 
+ellarakku
+vanakam
+''')
+print(f.readlines())
+f.seek(0)
+f.tell()

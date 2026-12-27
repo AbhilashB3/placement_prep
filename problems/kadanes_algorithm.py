@@ -10,4 +10,3 @@ for num in nums:
     else:
         sum=0
 print(final_sum)
-
