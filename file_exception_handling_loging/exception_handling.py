@@ -1,5 +1,5 @@
 try:
-    print(2+"hello")
+    print(5/0)
 except TypeError:
     print("Two diffferent datatypes add cheyalemu")
 except ZeroDivisionError:

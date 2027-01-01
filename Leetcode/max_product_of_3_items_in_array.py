@@ -1,4 +1,4 @@
-a=[-10,-10,5,2]
+a=[-10,-10,5,2,3,9,-11]
 prod=float("-inf")
 for i in range(len(a)):
     for j in range(i+1,len(a)):

@@ -3,9 +3,10 @@ def greet(fn):
         print(f"HI {name}")
         fn()
     return wrapper
+    
 
 @greet
 def greetings():
     print("HELLO")
 
-greetings("Ramu")
+greetings("bhanu")
